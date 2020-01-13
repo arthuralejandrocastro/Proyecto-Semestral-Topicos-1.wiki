@@ -15,7 +15,7 @@ Arturo Castro 4-763-908
 **Grupo VIL-341**
 
 
-**Profesor: **
+**Profesor:**
 
 Javier Sánchez Galán
 
