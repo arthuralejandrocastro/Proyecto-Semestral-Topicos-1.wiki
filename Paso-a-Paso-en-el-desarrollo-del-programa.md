@@ -8,7 +8,7 @@
 
 Comentarios:
 
-**I.**El "matplotlib plot" de python esta programado para cerrarse y abrirse de nuevo cuando se desee ver otro país.
+**I.** El "matplotlib plot" de python esta programado para cerrarse y abrirse de nuevo cuando se desee ver otro país.
 
 **II.** Para la interfaz se utilizo la librería de python "tkinter" y no frameworks, esto ya que el programa tiene la intención de mostrar una pantalla con datos pre-establecidos y no de insertar o borrar.
 
